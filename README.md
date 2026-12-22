@@ -1,4 +1,4 @@
-# *Kenan Alessa*
+# DARK
 
 Das ist ein 2D-Spiel (Platformer). Du spielst mit einer Figur und versuchst, die Tür zu erreichen. Aber es ist nicht so leicht, weil es Lava und Gegner gibt. Es gibt auch Münzen, die du sammeln musst.
 
@@ -26,11 +26,15 @@ Dieses Spiel habe ich mit Python programmiert und die Pygame-Bibliothek benutzt.
 
 Du brauchst Python und Pygame. Pygame installierst du so:
 
+```
 pip install pygame
+```
 
 Dann startest du das Spiel so:
 
+```
 python game.py
+```
 
 ## Was ich gelernt habe
 
